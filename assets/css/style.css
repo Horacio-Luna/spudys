@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff6b35, #f7931e);
+}
+
+.login-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo-login {
+    width: 120px;
+    margin-bottom: 1rem;
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    background: #ff6b35;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e55a2b;
+}
+
+.btn-primary {
+    background: #ff6b35;
+}
+
+.alert {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.error {
+    background: #ffe0e0;
+    color: #d32f2f;
+    border-left: 5px solid #d32f2f;
+}
+
+.success {
+    background: #e0ffe0;
+    color: #2e7d32;
+    border-left: 5px solid #2e7d32;
+}
+
+/* Dashboard común */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background: #ff6b35;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.top-bar {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #f8f9fa;
+}
+
+.btn-small {
+    padding: 6px 12px;
+    font-size: 14px;
+    width: auto;
+    margin: 0 2px;
+}
+
+/* Vista cajero: botones grandes */
+.pedido-producto {
+    display: inline-block;
+    background: #ff6b35;
+    color: white;
+    padding: 15px 20px;
+    margin: 8px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+.pedido-producto:hover {
+    background: #e55a2b;
+}
+
+.carrito {
+    background: #f1f1f1;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.total {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: right;
+}
