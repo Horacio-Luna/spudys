@@ -1,0 +1,233 @@
+/* Layout */
+.layout-cajero {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.panel-productos {
+    flex: 2;
+    min-width: 300px;
+}
+
+.panel-carrito {
+    flex: 1;
+    min-width: 320px;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Cards de productos */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6b35;
+    box-shadow: 0 8px 20px rgba(255, 107, 53, 0.2);
+}
+
+.producto-imagen {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: #f8f9fa;
+}
+
+.producto-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.producto-precio {
+    color: #ff6b35;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.btn-agregar {
+    background: #ff6b35;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+    width: 100%;
+}
+
+.btn-agregar:hover {
+    background: #e55a2b;
+    transform: scale(1.02);
+}
+
+/* Carrito */
+.panel-carrito h3 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ff6b35;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.carrito-vacio {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.carrito-item-info {
+    flex: 2;
+}
+
+.carrito-item-nombre {
+    font-weight: bold;
+}
+
+.carrito-item-cantidad {
+    font-size: 0.85em;
+    color: #666;
+}
+
+.carrito-item-precio {
+    font-weight: bold;
+    color: #ff6b35;
+}
+
+.total-caja {
+    font-size: 1.6em;
+    font-weight: bold;
+    text-align: right;
+    margin: 15px 0;
+    padding: 12px;
+    background: #fff3e8;
+    border-radius: 12px;
+    color: #ff6b35;
+}
+
+/* Formulario */
+.input-group {
+    margin: 15px 0;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-group select,
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    font-size: 1em;
+    transition: 0.2s;
+}
+
+.input-group select:focus,
+.input-group input:focus {
+    border-color: #ff6b35;
+    outline: none;
+}
+
+.vuelto {
+    font-size: 1.2em;
+    color: #28a745;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.btn-pagar {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1em;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #28a745, #20c997);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-pagar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-pagar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-cerrar-caja {
+    background: #dc3545;
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cerrar-caja:hover {
+    background: #c82333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .productos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 12px;
+    }
+
+    .panel-carrito {
+        position: static;
+        margin-top: 20px;
+    }
+}

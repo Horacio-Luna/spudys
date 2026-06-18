@@ -1,0 +1,12 @@
+/* Pestañas */
+.tab-content {
+    display: none; /* Oculto por defecto */
+}
+
+.tab-content.active {
+    display: block; /* Se muestra al activar */
+}
+
+.layout-cajero.hidden {
+    display: none; /* Oculta el panel principal del cajero */
+}

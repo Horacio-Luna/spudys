@@ -1,0 +1,59 @@
+body{
+            font-family: Arial, sans-serif;
+            margin:20px;
+        }
+
+        .ticket-box{
+            max-width:700px;
+            margin:auto;
+            border:1px solid #ddd;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        .header-ticket{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .linea-detalle{
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:8px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+            margin-bottom:15px;
+        }
+
+        table th,
+        table td{
+            border:1px solid #ccc;
+            padding:8px;
+        }
+
+        table th{
+            background:#f5f5f5;
+        }
+
+        .total-section{
+            font-size:20px;
+            font-weight:bold;
+            margin-top:15px;
+            border-top:2px solid #000;
+            padding-top:10px;
+        }
+
+        .footer-ticket{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        @media print{
+            .Noimprimir{
+                display:none;
+            }
+        }

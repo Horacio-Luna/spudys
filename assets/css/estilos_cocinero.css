@@ -1,0 +1,152 @@
+        /* Comandas */
+        .comandas-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .comanda-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            border-left: 5px solid #ff6b35;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .comanda-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .comanda-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ff6b35;
+        }
+
+        .comanda-numero {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+
+        .comanda-hora {
+            color: #6c757d;
+            font-size: 0.8em;
+            background: #f8f9fa;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .comanda-detalle {
+            margin: 15px 0;
+        }
+
+        .producto-item {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 10px;
+        }
+
+        .producto-cantidad {
+            background: #ff6b35;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+        }
+
+        .ingredientes-list {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #ddd;
+        }
+
+        .ingrediente-tag {
+            display: inline-block;
+            background: #e9ecef;
+            color: #495057;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.75em;
+            margin: 3px 4px 3px 0;
+        }
+
+        .ingrediente-cantidad {
+            color: #ff6b35;
+            font-weight: bold;
+        }
+
+        .btn-listo {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            margin-top: 15px;
+            transition: 0.3s;
+            font-size: 1em;
+        }
+
+        .btn-listo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+        }
+
+        .sin-pedidos {
+            text-align: center;
+            padding: 60px;
+            background: white;
+            border-radius: 20px;
+            color: #999;
+            font-size: 1.1em;
+        }
+
+        .audio-alert {
+            display: none;
+        }
+
+        /* Badge de estado */
+        .estado-badge {
+            display: inline-block;
+            background: #ffc107;
+            color: #333;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+
+
+        .card h3 {
+            font-size: 1.3em;
+            border-bottom: 2px solid #ff6b35;
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .comandas-container {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
